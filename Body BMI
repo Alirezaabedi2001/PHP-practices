@@ -1,0 +1,14 @@
+<?php
+
+$height = readline();   // قد شخص رااز خط فرمان  میگیرد
+$weight = readline();   // وزن شخص را از خط فرمان میگیرد  
+
+$BMI = $weight / ($height ** 2);    //bmi را محاسبه میکند
+
+$body_form = match (true) {     // با توجه به بی ام ای نتیجه را چاپ میکند
+    $BMI < 18.5 => "Underweight" ,
+    18.5 <= $BMI && $BMI < 25 => "Normal",
+    25 <= $BMI && $BMI < 30 => "Overweight",
+    default => "Obese"
+};
+echo($body_form);
