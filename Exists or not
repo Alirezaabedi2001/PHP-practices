@@ -1,0 +1,35 @@
+<?php
+
+$sorce = [];
+$sorce[0] = readline();
+$sorce[1] = readline();
+$sorce[2] = readline();
+$sorce[3] = readline();
+$sorce[4] = readline();
+$sorce[5] = readline();
+
+switch ($sorce[5]) {
+  
+  case $sorce[0]:
+    echo "YES";
+    break;
+    
+  case $sorce[1]:
+    echo "YES";
+    break;
+    
+  case $sorce[2]:
+    echo "YES";
+    break;
+    
+  case $sorce[3]:
+    echo "YES";
+    break;
+    
+  case $sorce[4]:
+    echo "YES";
+    break;
+    
+  default:
+    echo "NO";
+}
