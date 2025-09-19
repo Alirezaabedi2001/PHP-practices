@@ -1,0 +1,10 @@
+<?php
+
+$phone_num = ["Ali" => "0910" , "Dad" => "0919" , "Mom" => "9199" , "Bro" => "0994" , "Sis" => "0905"];
+
+$name = readline();  // با این دستور از خط فرمان ورودی میگیریم
+if(array_key_exists($name , $phone_num)) {
+    echo($name . " is exists the number is " . $phone_num[$name] );
+}else {
+    echo($name . " is not exists , you can add it.");
+}
